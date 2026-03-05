@@ -1,0 +1,9 @@
+{
+  "HomePage": {
+    "menu": "Menu del restaurante",
+    "about": "Go to the about page"
+  },
+  "AboutPage": {
+    "title": "You are on About Page"
+  }
+}
